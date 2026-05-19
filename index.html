@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>小红书收藏</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- 个人主页 - 收藏页面 -->
+    <div id="profile-page" class="page active">
+      <div class="header">
+        <button class="icon-btn" id="menu-btn">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+        <div class="header-right">
+          <button class="edit-btn">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
+            </svg>
+            编辑主页
+          </button>
+          <button class="icon-btn">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+            </svg>
+          </button>
+          <button class="icon-btn">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="profile-info">
+        <div class="avatar"></div>
+        <div class="user-details">
+          <h1 class="username">用户123</h1>
+          <p class="user-id">小红书号：0123456789</p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-item">
+          <span class="stat-number">32</span>
+          <span class="stat-label">关注</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2</span>
+          <span class="stat-label">粉丝</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">558</span>
+          <span class="stat-label">获赞与收藏</span>
+        </div>
+      </div>
+
+      <p class="bio">点击这里，填写简介</p>
+
+      <div class="quick-links">
+        <div class="quick-link-item">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          <span class="quick-link-title">浏览记录</span>
+          <svg class="w-4 h-4 quick-link-arrow" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="quick-link-item">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+          <span class="quick-link-title">RED创作大赛</span>
+          <svg class="w-4 h-4 quick-link-arrow" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="quick-link-item">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+          <span class="quick-link-title">群聊</span>
+          <svg class="w-4 h-4 quick-link-arrow" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn" data-tab="notes">笔记</button>
+        <button class="tab-btn" data-tab="comments">评论</button>
+        <button class="tab-btn active" data-tab="collection">收藏</button>
+        <button class="tab-btn" data-tab="liked">赞过</button>
+      </div>
+
+      <div class="sub-tabs">
+        <button class="sub-tab-btn" data-subtab="notes">笔记 136</button>
+        <button class="sub-tab-btn active" data-subtab="albums">专辑 1</button>
+        <button class="sub-tab-btn" data-subtab="files">文件 1</button>
+        <button class="icon-btn" style="margin-left: auto;">
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="create-album" id="create-album-btn">
+        <div class="create-album-left">
+          <div class="plus-icon">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+            </svg>
+          </div>
+          <span>创建新专辑</span>
+        </div>
+        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+        </svg>
+      </div>
+
+      <div class="album-section" id="album-list-container">
+        <!-- 动态渲染的专辑列表将在这里显示 -->
+      </div>
+
+      <div class="bottom-nav">
+        <button class="nav-item" data-nav="home">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+          </svg>
+          <span>首页</span>
+        </button>
+        <button class="nav-item" data-nav="market">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+          </svg>
+          <span>市集</span>
+        </button>
+        <button class="nav-item create-btn">
+          <div class="create-btn-inner">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </div>
+        </button>
+        <button class="nav-item" data-nav="messages">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+          </svg>
+          <span>消息</span>
+          <span class="badge">99+</span>
+        </button>
+        <button class="nav-item active" data-nav="profile">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+          </svg>
+          <span>我</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 侧边栏遮罩 -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- 侧边栏 -->
+    <div class="sidebar" id="sidebar">
+      <div class="sidebar-menu">
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/>
+          </svg>
+          <span>添加好友</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+          <span>创作者中心</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+          </svg>
+          <span>我的草稿</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+          </svg>
+          <span>我的活动</span>
+          <span class="menu-badge">新</span>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          <span>浏览记录</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+          </svg>
+          <span>我的下载</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002-2h2a2 2 0 002 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+          </svg>
+          <span>订单</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 00-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+          <span>购物车</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/>
+          </svg>
+          <span>钱包</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+          </svg>
+          <span>小程序</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="menu-item">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0118.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <span>瞬间</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="bottom-action">
+          <div class="bottom-action-icon">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1v-2a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1z"/>
+            </svg>
+          </div>
+          <span>扫一扫</span>
+        </div>
+        <div class="bottom-action">
+          <div class="bottom-action-icon">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+          </div>
+          <span>帮助与客服</span>
+        </div>
+        <div class="bottom-action" id="settings-btn">
+          <div class="bottom-action-icon">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <span>设置</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 设置页面 -->
+    <div id="settings-page" class="page settings-page">
+      <div class="settings-header">
+        <button class="icon-btn" id="back-to-profile">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+          </svg>
+        </button>
+        <h1 class="settings-title">设置</h1>
+      </div>
+
+      <div class="notification-section">
+        <h3 class="section-title">通知权限</h3>
+        <div class="notification-permission">
+          <div class="permission-info">
+            <span class="permission-label">浏览器通知：</span>
+            <span class="permission-status" id="notification-permission-status">检测中...</span>
+          </div>
+          <button class="permission-btn" id="notification-permission-btn">开启通知</button>
+        </div>
+      </div>
+
+      <div class="reminder-section">
+        <h3 class="section-title">提醒规则总览</h3>
+        <div class="reminder-list" id="reminder-list">
+          <p class="empty-reminder">暂无设置提醒的专辑</p>
+        </div>
+      </div>
+
+      <div class="settings-list">
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+          </svg>
+          <span>账号与安全</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <span>通用设置</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+          </svg>
+          <span>通知设置</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+          </svg>
+          <span>多语言和翻译</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+          </svg>
+          <span>隐私设置</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+          </svg>
+          <span>存储空间</span>
+          <span class="settings-right-text">1.47 GB</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+          </svg>
+          <span>内容偏好调节</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <span>收货地址</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H6a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/>
+          </svg>
+          <span>添加小组件</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+          </svg>
+          <span>未成年人模式</span>
+          <span class="settings-right-text">未开启</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+          </svg>
+          <span>新功能体验</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+          </svg>
+          <span>帮助与客服</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="settings-item">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          <span>关于小红书</span>
+          <svg class="w-5 h-5 text-gray-400" fill="none" stroke="#999" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="settings-actions">
+        <button class="settings-action-btn">切换账号</button>
+        <button class="settings-action-btn">退出登录</button>
+      </div>
+
+      <div class="settings-links">
+        <a href="#" class="settings-link">《个人信息收集清单》</a>
+        <a href="#" class="settings-link">《第三方信息共享清单》</a>
+        <br>
+        <a href="#" class="settings-link">《小红书用户服务协议》</a>
+        <a href="#" class="settings-link">《小红书用户隐私政策》</a>
+      </div>
+    </div>
+
+    <!-- 新建专辑页面 -->
+    <div id="new-album-page" class="page new-album-page">
+      <div class="new-album-header">
+        <button class="icon-btn" id="back-from-album">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+          </svg>
+        </button>
+        <h1 class="new-album-title">新建专辑</h1>
+        <button class="confirm-btn" id="confirm-album">确定</button>
+      </div>
+
+      <div class="new-album-form">
+        <div class="new-album-form-card">
+          <div class="new-album-form-item">
+            <span class="new-album-label">标题<span class="required">*</span></span>
+            <input type="text" class="new-album-input album-title-input" placeholder="为你的专辑添加一个标题" maxlength="12">
+          </div>
+          <div class="new-album-form-item border-top">
+            <span class="new-album-label">简介</span>
+            <input type="text" class="new-album-input" placeholder="简单介绍一下你的专辑吧">
+          </div>
+        </div>
+        
+        <div class="new-album-toggle-card">
+          <div class="new-album-toggle-row">
+            <div class="new-album-toggle-info">
+              <h3 class="new-album-toggle-title">公开我的专辑</h3>
+              <p class="new-album-toggle-desc">关闭后，他人将无法查看你的专辑内容</p>
+            </div>
+            <div class="new-album-toggle-switch active" id="toggle-public">
+              <div class="new-album-toggle-knob"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="new-album-toggle-card">
+          <div class="new-album-toggle-row">
+            <div class="new-album-toggle-info">
+              <h3 class="new-album-toggle-title">和好友共享专辑</h3>
+              <p class="new-album-toggle-desc">开启后，你可以邀请好友编辑专辑内容</p>
+            </div>
+            <div class="new-album-toggle-switch" id="toggle-share">
+              <div class="new-album-toggle-knob"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="new-album-toggle-card">
+          <div class="new-album-toggle-row">
+            <div class="new-album-toggle-info">
+              <h3 class="new-album-toggle-title">定时提醒</h3>
+              <p class="new-album-toggle-desc">开启后，会在指定时间提醒你查看专辑</p>
+            </div>
+            <div class="new-album-toggle-switch" id="toggle-reminder">
+              <div class="new-album-toggle-knob"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reminder-settings" id="reminder-settings" style="display: none;">
+          <div class="reminder-item">
+            <span class="reminder-label">提醒周期</span>
+            <div class="reminder-stepper">
+              <button class="stepper-btn" id="reminder-days-minus">-</button>
+              <span class="stepper-value" id="reminder-days-value">7</span>
+              <button class="stepper-btn" id="reminder-days-plus">+</button>
+              <span class="stepper-unit">天</span>
+            </div>
+          </div>
+          <div class="reminder-item">
+            <span class="reminder-label">提醒时间</span>
+            <button class="time-picker-btn" id="reminder-time-btn">09:00</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 专辑详情页面 -->
+    <div id="album-detail-page" class="page">
+      <div class="album-detail-header">
+        <button class="icon-btn" id="back-from-album-detail">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+          </svg>
+        </button>
+        <div style="flex: 1;"></div>
+        <button class="icon-btn">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="album-detail-content">
+        <div class="album-title-row">
+          <h1 class="album-detail-title">拼豆</h1>
+          <button class="manage-btn" id="manage-btn">管理</button>
+        </div>
+        
+        <p class="album-detail-desc">暂无简介</p>
+        
+        <div class="share-section">
+          <div class="share-checkbox">
+            <svg class="w-4 h-4" fill="none" stroke="#999" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+            </svg>
+          </div>
+          <span class="share-text">邀请好友共享</span>
+        </div>
+
+        <div class="collection-content">
+          <button class="add-collection-btn" id="add-collection-btn">添加收藏</button>
+          <div class="collection-list" id="collection-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 管理栏遮罩 -->
+    <div class="manage-overlay" id="manage-overlay"></div>
+
+    <!-- 管理栏 -->
+    <div class="manage-sheet" id="manage-sheet">
+      <div class="manage-sheet-content">
+        <button class="manage-item" id="add-note-sheet">添加笔记</button>
+        <button class="manage-item" id="batch-manage">批量管理</button>
+        <button class="manage-item" id="clear-invalid">一键清除失效笔记</button>
+        <button class="manage-item" id="edit-album-sheet">编辑专辑</button>
+        <button class="manage-item cancel-item" id="cancel-manage">取消</button>
+      </div>
+    </div>
+
+    <!-- 专辑编辑页面 -->
+    <div id="edit-album-page" class="page edit-album-page">
+      <div class="edit-album-header">
+        <button class="icon-btn" id="back-from-edit">
+          <svg class="w-6 h-6" fill="none" stroke="#333" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+          </svg>
+        </button>
+        <h1 class="edit-album-title">编辑专辑</h1>
+        <button class="save-btn" id="save-album">保存</button>
+      </div>
+
+      <div class="edit-album-content">
+        <div class="edit-form-card">
+          <div class="edit-form-item">
+            <span class="edit-label">标题<span class="required">*</span></span>
+            <input type="text" class="edit-input album-title-input" value="拼豆" maxlength="12">
+          </div>
+          <div class="edit-form-item border-bottom">
+            <span class="edit-label">简介</span>
+            <input type="text" class="edit-input" value="暂无简介">
+          </div>
+        </div>
+        
+        <div class="edit-toggle-card">
+          <div class="toggle-row">
+            <div class="toggle-info">
+              <h3 class="toggle-title">公开我的专辑</h3>
+              <p class="toggle-desc">关闭后，他人将无法查看你的专辑内容</p>
+            </div>
+            <div class="edit-toggle" id="edit-toggle-public">
+              <div class="edit-toggle-knob"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="edit-toggle-card">
+          <div class="toggle-row">
+            <div class="toggle-info">
+              <h3 class="toggle-title">和好友共享专辑</h3>
+              <p class="toggle-desc">开启后，你可以邀请好友编辑专辑内容</p>
+            </div>
+            <div class="edit-toggle" id="edit-toggle-share">
+              <div class="edit-toggle-knob"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edit-toggle-card">
+          <div class="toggle-row">
+            <div class="toggle-info">
+              <h3 class="toggle-title">定时提醒</h3>
+              <p class="toggle-desc">开启后，会在指定时间提醒你查看专辑</p>
+            </div>
+            <div class="edit-toggle" id="edit-toggle-reminder">
+              <div class="edit-toggle-knob"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edit-reminder-settings" id="edit-reminder-settings" style="display: none;">
+          <div class="edit-reminder-item">
+            <span class="edit-reminder-label">提醒周期</span>
+            <div class="reminder-stepper">
+              <button class="stepper-btn" id="edit-reminder-days-minus">-</button>
+              <span class="stepper-value" id="edit-reminder-days-value">7</span>
+              <button class="stepper-btn" id="edit-reminder-days-plus">+</button>
+              <span class="stepper-unit">天</span>
+            </div>
+          </div>
+          <div class="edit-reminder-item">
+            <span class="edit-reminder-label">提醒时间</span>
+            <button class="time-picker-btn" id="edit-reminder-time-btn">09:00</button>
+          </div>
+        </div>
+      </div>
+
+      <button class="delete-album-btn" id="delete-album-btn">删除专辑</button>
+    </div>
+  </div>
+
+  <!-- Toast 轻提示组件 -->
+  <div id="toast" class="toast" style="display: none;">
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- ConfirmModal 确认弹窗组件 -->
+  <div id="confirm-modal" class="confirm-modal" style="display: none;">
+    <div class="confirm-overlay" id="confirm-overlay"></div>
+    <div class="confirm-dialog">
+      <h3 class="confirm-title" id="confirm-title">确认删除</h3>
+      <p class="confirm-message" id="confirm-message">确定要删除吗？</p>
+      <div class="confirm-buttons">
+        <button class="confirm-cancel-btn" id="confirm-cancel">取消</button>
+        <button class="confirm-delete-btn" id="confirm-delete">删除</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+<!-- 底部时间选择器弹窗 -->
+<div class="time-picker-overlay" id="time-picker-overlay" style="display: none;">
+  <div class="time-picker-modal" id="time-picker-modal">
+    <div class="time-picker-header">
+      <button class="time-picker-cancel" id="time-picker-cancel">取消</button>
+      <span class="time-picker-title">选择时间</span>
+      <button class="time-picker-confirm" id="time-picker-confirm">确定</button>
+    </div>
+    <div class="time-picker-body">
+      <div class="time-picker-column">
+        <div class="time-picker-wheel" id="hour-wheel">
+          <div class="wheel-item">00</div>
+          <div class="wheel-item">01</div>
+          <div class="wheel-item">02</div>
+          <div class="wheel-item">03</div>
+          <div class="wheel-item">04</div>
+          <div class="wheel-item">05</div>
+          <div class="wheel-item">06</div>
+          <div class="wheel-item">07</div>
+          <div class="wheel-item">08</div>
+          <div class="wheel-item active">09</div>
+          <div class="wheel-item">10</div>
+          <div class="wheel-item">11</div>
+          <div class="wheel-item">12</div>
+          <div class="wheel-item">13</div>
+          <div class="wheel-item">14</div>
+          <div class="wheel-item">15</div>
+          <div class="wheel-item">16</div>
+          <div class="wheel-item">17</div>
+          <div class="wheel-item">18</div>
+          <div class="wheel-item">19</div>
+          <div class="wheel-item">20</div>
+          <div class="wheel-item">21</div>
+          <div class="wheel-item">22</div>
+          <div class="wheel-item">23</div>
+        </div>
+        <div class="wheel-label">小时</div>
+      </div>
+      <div class="time-picker-divider">:</div>
+      <div class="time-picker-column">
+        <div class="time-picker-wheel" id="minute-wheel">
+          <div class="wheel-item active">00</div>
+          <div class="wheel-item">01</div>
+          <div class="wheel-item">02</div>
+          <div class="wheel-item">03</div>
+          <div class="wheel-item">04</div>
+          <div class="wheel-item">05</div>
+          <div class="wheel-item">06</div>
+          <div class="wheel-item">07</div>
+          <div class="wheel-item">08</div>
+          <div class="wheel-item">09</div>
+          <div class="wheel-item">10</div>
+          <div class="wheel-item">11</div>
+          <div class="wheel-item">12</div>
+          <div class="wheel-item">13</div>
+          <div class="wheel-item">14</div>
+          <div class="wheel-item">15</div>
+          <div class="wheel-item">16</div>
+          <div class="wheel-item">17</div>
+          <div class="wheel-item">18</div>
+          <div class="wheel-item">19</div>
+          <div class="wheel-item">20</div>
+          <div class="wheel-item">21</div>
+          <div class="wheel-item">22</div>
+          <div class="wheel-item">23</div>
+          <div class="wheel-item">24</div>
+          <div class="wheel-item">25</div>
+          <div class="wheel-item">26</div>
+          <div class="wheel-item">27</div>
+          <div class="wheel-item">28</div>
+          <div class="wheel-item">29</div>
+          <div class="wheel-item">30</div>
+          <div class="wheel-item">31</div>
+          <div class="wheel-item">32</div>
+          <div class="wheel-item">33</div>
+          <div class="wheel-item">34</div>
+          <div class="wheel-item">35</div>
+          <div class="wheel-item">36</div>
+          <div class="wheel-item">37</div>
+          <div class="wheel-item">38</div>
+          <div class="wheel-item">39</div>
+          <div class="wheel-item">40</div>
+          <div class="wheel-item">41</div>
+          <div class="wheel-item">42</div>
+          <div class="wheel-item">43</div>
+          <div class="wheel-item">44</div>
+          <div class="wheel-item">45</div>
+          <div class="wheel-item">46</div>
+          <div class="wheel-item">47</div>
+          <div class="wheel-item">48</div>
+          <div class="wheel-item">49</div>
+          <div class="wheel-item">50</div>
+          <div class="wheel-item">51</div>
+          <div class="wheel-item">52</div>
+          <div class="wheel-item">53</div>
+          <div class="wheel-item">54</div>
+          <div class="wheel-item">55</div>
+          <div class="wheel-item">56</div>
+          <div class="wheel-item">57</div>
+          <div class="wheel-item">58</div>
+          <div class="wheel-item">59</div>
+        </div>
+        <div class="wheel-label">分钟</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 添加/编辑收藏弹窗 -->
+<div class="collection-form-overlay" id="collection-form-overlay" style="display: none;">
+  <div class="collection-form-modal">
+    <div class="collection-form-header">
+      <button class="collection-form-cancel" id="collection-form-cancel">取消</button>
+      <span class="collection-form-title" id="collection-form-title">添加收藏</span>
+      <button class="collection-form-confirm" id="collection-form-confirm">保存</button>
+    </div>
+    <div class="collection-form-body">
+      <div class="form-item">
+        <label class="form-label">标题</label>
+        <input type="text" class="form-input" id="collection-title" placeholder="请输入标题">
+      </div>
+      <div class="form-item">
+        <label class="form-label">链接</label>
+        <input type="url" class="form-input" id="collection-url" placeholder="请输入链接（可选）">
+      </div>
+    </div>
+  </div>
+</div>
+
+</html>
